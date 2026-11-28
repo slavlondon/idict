@@ -303,12 +303,3 @@ my_dict.validate()
     # {'a': None, 'b': {'bb1': None, 'bb2': 123}}
         
     ```
-
-## Authors
-
-* **Slawomir Hadas** - *author* - [Github](https://github.com/hadasbro)
-
-## See more
-See `./tests` for more examples
-
----
